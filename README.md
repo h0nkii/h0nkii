@@ -2,7 +2,7 @@
 
 # Nicole Sebko
 
-### Electronics & Computers · Networking · Cybersecurity · Materials Engineering
+### Embedded Systems · System Administration · Networking & Cybersecurity · Materials Engineering
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=00E5FF&center=true&vCenter=true&width=600&lines=Young+EE+from+ORT+Rehovot;Open+University+afik+maavar;Materials+Engineering+%40+Tel+Aviv+University;Networking+%26+Cybersecurity)](https://git.io/typing-svg)
 
@@ -22,6 +22,7 @@ I'm a **system administrator** working with **Microsoft Intune** and PowerShell 
 
 ## Focus areas
 
+![Embedded](https://img.shields.io/badge/Embedded_Systems-FF6D00?style=flat-square)
 ![Electronics](https://img.shields.io/badge/Electronics-%26_Computers-00E5FF?style=flat-square)
 ![Networking](https://img.shields.io/badge/Networking-7C4DFF?style=flat-square)
 ![Cybersecurity](https://img.shields.io/badge/Cybersecurity-FF4081?style=flat-square)
@@ -30,7 +31,7 @@ I'm a **system administrator** working with **Microsoft Intune** and PowerShell 
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
-- 🔌 **Electronics & computers** — hardware roots from ORT Rehovot
+- 🔌 **Embedded systems** — microcontrollers, circuit design, signal processing, hardware-software integration
 - 🌐 **Networking** — how systems connect, and how to keep them running
 - 🛡️ **Cybersecurity fundamentals** — hands-on practice on TryHackMe
 - 🧪 **Materials engineering** — my degree direction at Tel Aviv University
