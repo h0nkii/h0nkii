@@ -53,3 +53,15 @@ I'm a **system administrator** working with **Microsoft Intune** and PowerShell 
 ![GitHub stats](https://github-readme-stats.vercel.app/api?username=h0nkii&show_icons=true&theme=tokyonight&hide_border=true)
 
 </div>
+
+<div align="center">
+
+```
+  /\_/\
+ ( o.o )
+  > ^ <
+```
+
+*cat-approved code* 🐾
+
+</div>
