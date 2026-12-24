@@ -62,6 +62,6 @@ I'm a **system administrator** working with **Microsoft Intune** and PowerShell 
   > ^ <
 ```
 
-*cat-approved code* 🐾
+*cat-approved code, supervised by Patrick* 🐾
 
 </div>
