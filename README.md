@@ -43,7 +43,7 @@ I'm a **system administrator** working with **Microsoft Intune** and PowerShell 
 
 ## Projects
 
-- PowerShell scripts — my main tool for automation (coming to GitHub soon)
+- [powershell-sysadmin-toolkit](https://github.com/h0nkii/powershell-sysadmin-toolkit) — six tested PowerShell scripts for system administration: health reports, disk monitoring, network checks, software inventory, local admin audit, safe temp cleanup
 - CTF / lab write-ups — coming soon
 
 <div align="center">
