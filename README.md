@@ -43,7 +43,6 @@ I'm a **system administrator** working with **Microsoft Intune** and PowerShell 
 
 ## Projects
 
-- [small-math-quiz](https://github.com/h0nkii/small-math-quiz) — an early quiz program
 - PowerShell scripts — my main tool for automation (coming to GitHub soon)
 - CTF / lab write-ups — coming soon
 
