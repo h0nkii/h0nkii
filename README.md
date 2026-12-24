@@ -7,6 +7,7 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=00E5FF&center=true&vCenter=true&width=600&lines=Young+EE+from+ORT+Rehovot;Open+University+afik+maavar;Materials+Engineering+%40+Tel+Aviv+University;Networking+%26+Cybersecurity)](https://git.io/typing-svg)
 
 [![GitHub](https://img.shields.io/badge/GitHub-h0nkii-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/h0nkii)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Nicole_Sebko-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nicolesebko/)
 [![Instagram](https://img.shields.io/badge/Instagram-%40nicolesebko-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/nicolesebko)
 
 </div>
