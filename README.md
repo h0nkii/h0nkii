@@ -17,7 +17,7 @@
 
 Young electronics & computer engineering graduate (practical engineer) from **ORT Rehovot** (13th–14th grade program), now on the Open University of Israel **afik maavar** (transfer track) toward **materials engineering at Tel Aviv University**.
 
-Alongside my studies I'm building toward networking and cybersecurity through hands-on labs, CTFs, and the Hackeriot community.
+I'm a **system administrator** working with **Microsoft Intune** and PowerShell automation. Alongside my studies I'm building toward networking and cybersecurity through hands-on labs, CTFs, and the Hackeriot community.
 
 ## Focus areas
 
@@ -25,6 +25,7 @@ Alongside my studies I'm building toward networking and cybersecurity through ha
 ![Networking](https://img.shields.io/badge/Networking-7C4DFF?style=flat-square)
 ![Cybersecurity](https://img.shields.io/badge/Cybersecurity-FF4081?style=flat-square)
 ![Materials](https://img.shields.io/badge/Materials_Engineering-00E676?style=flat-square)
+![Intune](https://img.shields.io/badge/Microsoft_Intune-0078D4?style=flat-square&logo=microsoft&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
@@ -37,6 +38,7 @@ Alongside my studies I'm building toward networking and cybersecurity through ha
 
 - 📚 Open University afik maavar → materials engineering, Tel Aviv University
 - 🎯 Practicing on TryHackMe and joining cybersecurity meetups/CTFs
+- 💼 System administrator — Microsoft Intune, PowerShell automation
 - 🔎 Interested in Network Administrator roles (on-site, hybrid, or remote)
 
 ## Projects
