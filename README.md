@@ -25,8 +25,8 @@ Alongside my studies I'm building toward networking and cybersecurity through ha
 ![Networking](https://img.shields.io/badge/Networking-7C4DFF?style=flat-square)
 ![Cybersecurity](https://img.shields.io/badge/Cybersecurity-FF4081?style=flat-square)
 ![Materials](https://img.shields.io/badge/Materials_Engineering-00E676?style=flat-square)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
 - 🔌 **Electronics & computers** — hardware roots from ORT Rehovot
 - 🌐 **Networking** — how systems connect, and how to keep them running
@@ -41,7 +41,8 @@ Alongside my studies I'm building toward networking and cybersecurity through ha
 
 ## Projects
 
-- [small-math-quiz](https://github.com/h0nkii/small-math-quiz) — a small Java quiz program
+- [small-math-quiz](https://github.com/h0nkii/small-math-quiz) — an early quiz program
+- PowerShell scripts — my main tool for automation (coming to GitHub soon)
 - CTF / lab write-ups — coming soon
 
 <div align="center">
